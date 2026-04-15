@@ -1,0 +1,19 @@
+[app]
+data_dir = "./data"
+
+[database]
+path = "./data/tieba-sign.db"
+
+[logging]
+dir = "./logs"
+console_level = "info"
+file_level = "info"
+
+[scheduler]
+daily_at = "09:00"
+base_delay_seconds = 3
+jitter_seconds = 5
+
+[http]
+user_agent = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+timeout_seconds = 20

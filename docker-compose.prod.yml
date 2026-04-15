@@ -1,0 +1,12 @@
+services:
+  tieba-sign:
+    image: ghcr.io/yenharvey/tieba-sign:latest
+    container_name: tieba-sign
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      TZ: Asia/Shanghai
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
